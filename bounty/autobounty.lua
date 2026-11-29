@@ -193,13 +193,13 @@ local InjectedConfig = (function()
     return cfg
 end)()
 -- Use the same UI dependency as the supplied production backend.
-local WindUI = loadstring(game:HttpGet("https://rjr-loader.top/script/www"))()
+local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/bounty/ui.lua"))()
 if type(WindUI) ~= "table" or type(WindUI.CreateWindow) ~= "function" then
     if getgenv then
         getgenv().AutoBountyMainLoaded = nil
         getgenv().AutoBountyMainReady = nil
     end
-    warn("[Auto Bounty] Backend WindUI returned no CreateWindow API: https://rjr-loader.top/script/www")
+    warn("[Auto Bounty] Backend WindUI returned no CreateWindow API: https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/bounty/ui.lua")
     return
 end
 
@@ -3965,7 +3965,7 @@ do
     else
         task.spawn(function()
             local ok, mod = pcall(function()
-                return loadstring(game:HttpGet("https://rjr-loader.top/script/icon"))()
+                return loadstring(game:HttpGet(""))()
             end)
             if ok and type(mod) == "table" and type(mod.Mount) == "function" then
                 RJRBanner = mod
