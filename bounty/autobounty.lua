@@ -1,4 +1,3 @@
------ open source------pls join my discord server  https://discord.gg/rjrhub
 repeat task.wait() until game:IsLoaded() and game:GetService("Players").LocalPlayer
 if _G.RJR_HUB_autobounty_Loaded then
 	return
@@ -1591,7 +1590,7 @@ end
 local HUD = {}
 
 local function SetupHUD()
-local RE_EXECUTE_URL = "https://rjr-loader.top/script/auto_bounty"
+local RE_EXECUTE_URL = "https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/bounty/autobounty.lua"
 local SCRIPT_START_TICK = tick()
 local RunTimeCarry = tonumber(getgenv and getgenv().AutoBountyRunTime) or 0
 local BountyBase = nil
@@ -3936,9 +3935,9 @@ end
 -- ═══════════════════════════════════════════════════════════════
 -- Discord 标签页（排在标签栏最上方）
 -- ═══════════════════════════════════════════════════════════════
-local DISCORD_INVITE_URL = "https://discord.gg/rjrhub"
+local DISCORD_INVITE_URL = "https://discord.gg/"
 local DiscordCard = Tabs.Discord:Paragraph({
-    Title = "RJR Hub",
+    Title = "E7 Hub",
     Desc = T("请加入我们的服务器") .. "\n" .. DISCORD_INVITE_URL,
     Thumbnail = "",
     ThumbnailSize = 120,
