@@ -16,7 +16,7 @@ local LocalPlayer = Players.LocalPlayer
 local PlaceId = game.PlaceId
 local JobId = game.JobId
 
-local SCRIPT_URL = "https://rjr-loader.top/script/findfruit"
+local SCRIPT_URL = "https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/findfruit/findfruit.lua"
 local DEFAULT_LANGUAGE = "Chinese"
 local DEFAULT_AUTO_EXECUTE = true
 
@@ -150,7 +150,7 @@ getgenv().AutoFindFruitPending = nil
 getgenv().AutoFindFruitLoaded = true
 
 local WindUI = loadstring(request({
-    Url = "https://rjr-loader.top/script/wind"
+    Url = "https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/findfruit/ui.lua"
 }).Body)()
 
 local Window = WindUI:CreateWindow({
@@ -1558,7 +1558,7 @@ Tabs.Webhook:Section({ Title = T("Webhook 通知") })
 Tabs.Webhook:Input({
     Title = "Webhook URL",
     Value = _G.WebhookUrl,
-    Placeholder = "https://discord.com/api/webhooks/...",
+    Placeholder = "",
     Callback = function(text)
         _G.WebhookUrl = text
     end
@@ -1749,5 +1749,3 @@ task.spawn(function()
         pcall(function() writefile("Hub.file", "false") end)
     end
 end)
-
-loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/a46598a31275499e3b441f1d7e521439.lua"))()
