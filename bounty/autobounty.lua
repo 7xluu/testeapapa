@@ -4050,5 +4050,3 @@ end
 
 
 if getgenv then getgenv().AutoBountyMainReady = true end
-
-loadstring(game:HttpGet(""))()
