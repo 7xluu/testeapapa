@@ -7464,9 +7464,9 @@ do
         _G.Mode = "Seguidor"
     end
 end
-local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
-local SaveManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/SaveManager.lua"))()
-local InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/InterfaceManager.lua"))()
+local Fluent = loadstring(game:HttpGet("https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/kaitu/main.lua"))()
+local SaveManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/kaitu/save.lua"))()
+local InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/7xluu/testeapapa/refs/heads/main/kaitu/manage.lua"))()
 local LANGUAGE_LABELS = _G.RJR_LanguageLabels or { "English", "Español", "中文" }
 local function NormalizeLanguage(value)
     local norm = _G.RJR_NormalizeLanguage
@@ -7480,8 +7480,8 @@ if getgenv and not _G.RJR_LangFromLoader then
     getgenv().language = _G.Language
 end
 local Window = Fluent:CreateWindow({
-    Title = "RJR Hub | Auto Leviathan",
-    SubTitle = "by Kismile",
+    Title = "e7 Hub | Auto Leviathan",
+    SubTitle = "by Kiss",
     TabWidth = 160,
     Size = UDim2.fromOffset(606, 503),
     Acrylic = false,
@@ -8966,7 +8966,7 @@ do
         Title = T("webhook.url"),
         Description = T("webhook.url.desc"),
         Default = _G.WebhookURL,
-        Placeholder = "https://discord.com/api/webhooks/...",
+        Placeholder = "",
         Finished = true,
         Callback = function(Text)
             _G.WebhookURL = tostring(Text or "")
@@ -10493,12 +10493,12 @@ end
 do
     Tabs.Announce:AddParagraph({
         Title = T("ann.dc"),
-        Content = "https://discord.gg/rjrhub",
+        Content = "",
     })
     local CopyButton = Tabs.Announce:AddButton({
         Title = T("ann.copy"),
         Callback = function()
-            pcall(setclipboard, "https://discord.gg/rjrhub")
+            pcall(setclipboard, "https://discord.gg/")
             SendNotify(T("notify.title"), T("ann.copied"))
         end,
     })
